@@ -1,3 +1,5 @@
+
+
 # GatoIO交易工具
 
 ## 环境依赖
@@ -9,7 +11,7 @@ pip install -r requirements.txt
 ```
 
 ## 用法
-在配置文件`config.py`中填入自己的api key和secret，`REAL=False`时可用于测试，不会发起真实交易
+在配置文件`config.py`中填入自己的api key和secret，`REAL`默认为`True`，设为`REAL=False`时可用于测试，不会发起真实交易
 
 ```shell
 # 查看帮助
